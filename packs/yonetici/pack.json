@@ -1,0 +1,9 @@
+{
+  "name": "yonetici",
+  "title": "Yönetici",
+  "summary": "Haftalık iş raporu (Munin görev kayıtlarından) ve istenince toplantı notu / yapılacaklar yakalama (notes/<konu>/).",
+  "roles": ["yonetici"],
+  "skills": ["skills/haftalik-rapor", "skills/toplanti-notu"],
+  "hooks": [],
+  "rules": []
+}

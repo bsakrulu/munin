@@ -1,0 +1,9 @@
+{
+  "name": "pr-kontrol",
+  "title": "PR kontrolü",
+  "summary": "PR açmadan / push'tan önce kısa kontrol listesi: anlamı değişenin okuyucuları, denetim kaydı, yetki testleri, metinlerin son koda göre okunması, bütün yorumlar, tek bağımsız inceleme.",
+  "roles": ["yazilimci", "devops"],
+  "skills": ["skills/pr-kontrol"],
+  "hooks": [],
+  "rules": ["rules/pr-kontrol.md"]
+}

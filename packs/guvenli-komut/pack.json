@@ -1,0 +1,11 @@
+{
+  "name": "guvenli-komut",
+  "title": "Güvenli komut",
+  "summary": "Yıkıcı komutlardan (kubectl delete, terraform apply, DROP, force push, main'e push, az delete) önce onay sorar. Model kullanmaz.",
+  "roles": ["devops"],
+  "skills": [],
+  "hooks": [
+    {"event": "PreToolUse", "matcher": "Bash|PowerShell", "script": "hooks/guvenli_komut.py", "args": [], "timeout": 5}
+  ],
+  "rules": []
+}

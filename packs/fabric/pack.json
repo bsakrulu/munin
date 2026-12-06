@@ -1,0 +1,10 @@
+{
+  "name": "fabric",
+  "title": "Fabric / Power BI",
+  "summary": "Microsoft Fabric'e bağlanma, tablo yükleme ve ambar modelleme skill'leri + adım adım bağlantı kontrolü (fabric_doctor). Kimlik: mevcut az login oturumu; sır dosyaya yazılmaz.",
+  "roles": ["fabric", "veri"],
+  "skills": ["skills/connecting-to-fabric", "skills/loading-fabric-tables", "skills/modeling-fabric-warehouses"],
+  "files": ["fabric_doctor.py"],
+  "hooks": [],
+  "rules": []
+}

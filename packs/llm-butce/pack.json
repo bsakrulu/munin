@@ -1,0 +1,10 @@
+{
+  "name": "llm-butce",
+  "title": "LLM bütçe (yalnız tarif)",
+  "summary": "LLM uygulaması geliştirenler için maliyet tahmini kuralı; kod yok, yalnız rules dosyası.",
+  "roles": [],
+  "suggest_only": true,
+  "skills": [],
+  "hooks": [],
+  "rules": ["README.md"]
+}

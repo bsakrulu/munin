@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+data/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.*
+answers.json
+*.local.json
+.state/
+
+# yerel gelistirme (yayinlanmaz)
+dev/
