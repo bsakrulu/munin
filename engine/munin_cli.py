@@ -353,12 +353,9 @@ def main() -> int:
         if not val:
             print("munin hakkimda tamam|hayir|sonra")
             return 1
-        from common import load_config, munin_home
         cfg = load_config()
         cfg["about_import"] = val
-        p = munin_home() / "config.json"
-        p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
+        save_config(cfg)
         print(f"hakkımda aktarımı: {val}")
         return 0
     if cmd in ("surum", "versiyon", "version"):
